@@ -1,0 +1,84 @@
+# -----------------------
+# Sistema / Editor
+# -----------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# -----------------------
+# Node / Frontend / Backend
+# -----------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+.vite/
+.cache/
+
+# -----------------------
+# TypeScript
+# -----------------------
+*.tsbuildinfo
+
+# -----------------------
+# Environment variables
+# -----------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------
+# Logs
+# -----------------------
+logs/
+*.log
+
+# -----------------------
+# Supabase / DB
+# -----------------------
+supabase/.temp/
+supabase/.branches/
+
+# -----------------------
+# Docker
+# -----------------------
+**/.dockerignore
+docker-data/
+docker-volumes/
+
+# -----------------------
+# Python / FastAPI
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env.venv
+
+# -----------------------
+# Testing
+# -----------------------
+coverage/
+*.lcov
+
+# -----------------------
+# Monaco / Workers (si se generan)
+# -----------------------
+monaco-editor/
+*.worker.js
+
+# -----------------------
+# OS / Misc
+# -----------------------
+Thumbs.db
+
